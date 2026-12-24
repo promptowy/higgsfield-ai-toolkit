@@ -1,0 +1,129 @@
+{
+  "source": "https://higgsfield.ai/pricing.md",
+  "official_last_updated": "2026-12-24",
+  "unlimited_rule": "Unlimited & free generations work only on higgsfield.ai web (not via MCP/CLI, Canvas, or Supercomputer).",
+  "individual_plans": [
+    {
+      "plan": "Free",
+      "credits": 0,
+      "regular_monthly_usd": 0,
+      "first_month_usd": 0,
+      "annual_monthly_usd": 0,
+      "monthly_text": "Free",
+      "annual_text": "Free"
+    },
+    {
+      "plan": "Starter",
+      "credits": 270,
+      "regular_monthly_usd": 19.0,
+      "first_month_usd": 19.0,
+      "annual_monthly_usd": 19.0,
+      "monthly_text": "$19/mo",
+      "annual_text": "$19/mo, billed $228 yearly"
+    },
+    {
+      "plan": "Plus",
+      "credits": 1200,
+      "regular_monthly_usd": 59.0,
+      "first_month_usd": 47.0,
+      "annual_monthly_usd": 30.0,
+      "monthly_text": "$47 first month, then $59/mo",
+      "annual_text": "$30/mo, billed $360 yearly (list price $59/mo)"
+    },
+    {
+      "plan": "Ultra 3k",
+      "credits": 3000,
+      "regular_monthly_usd": 129.0,
+      "first_month_usd": 79.0,
+      "annual_monthly_usd": 45.0,
+      "monthly_text": "$79 first month, then $129/mo",
+      "annual_text": "$45/mo, billed $540 yearly (list price $129/mo)"
+    },
+    {
+      "plan": "Ultra 6k",
+      "credits": 6000,
+      "regular_monthly_usd": 250.0,
+      "first_month_usd": 150.0,
+      "annual_monthly_usd": 80.0,
+      "monthly_text": "$150 first month, then $250/mo",
+      "annual_text": "$80/mo, billed $960 yearly (list price $258/mo)"
+    },
+    {
+      "plan": "Ultra 9k",
+      "credits": 9000,
+      "regular_monthly_usd": 375.0,
+      "first_month_usd": 225.0,
+      "annual_monthly_usd": 119.0,
+      "monthly_text": "$225 first month, then $375/mo",
+      "annual_text": "$119/mo, billed $1,428 yearly (list price $387/mo)"
+    }
+  ],
+  "model_credits_5s": [
+    {
+      "id": "wan-3.0-720p",
+      "name": "Wan 3.0 (720p, 5s)",
+      "credits": 7.5,
+      "starter_ok": true
+    },
+    {
+      "id": "kling-4.0-flash-720p",
+      "name": "Kling 4.0 Flash (720p, 5s)",
+      "credits": 7.5,
+      "starter_ok": true
+    },
+    {
+      "id": "genjutsu-lite-720p",
+      "name": "Genjutsu Lite (720p, 5s)",
+      "credits": 10.0,
+      "starter_ok": true
+    },
+    {
+      "id": "kling-4.0-1080p",
+      "name": "Kling 4.0 (1080p, 5s)",
+      "credits": 18.75,
+      "starter_ok": true
+    },
+    {
+      "id": "seedance-2.5-flash-720p",
+      "name": "Seedance 2.5 Flash (720p, 5s)",
+      "credits": 25.0,
+      "starter_ok": false
+    },
+    {
+      "id": "seedance-2.6-720p",
+      "name": "Seedance 2.6 (720p, 5s)",
+      "credits": 35.0,
+      "starter_ok": false
+    },
+    {
+      "id": "seedance-2.6-1080p",
+      "name": "Seedance 2.6 (1080p, 5s)",
+      "credits": 80.0,
+      "starter_ok": false
+    },
+    {
+      "id": "seedance-2.6-4k",
+      "name": "Seedance 2.6 (4K, 5s)",
+      "credits": 140.0,
+      "starter_ok": false
+    },
+    {
+      "id": "face-swap-photo",
+      "name": "Face Swap (Photo, 1 face)",
+      "credits": 2.0,
+      "starter_ok": true
+    },
+    {
+      "id": "nano-banana-3-2k",
+      "name": "Nano Banana 3 (2K Image)",
+      "credits": 0.75,
+      "starter_ok": true
+    },
+    {
+      "id": "nano-banana-3-4k",
+      "name": "Nano Banana 3 (4K Image)",
+      "credits": 2.0,
+      "starter_ok": true
+    }
+  ]
+}
